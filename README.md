@@ -1,5 +1,13 @@
 # الثلث الحرّ — Thuluth Hur
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `SHA256SUMS.txt`](https://github.com/owlsfiles-ai/thuluth-font/releases/download/v0.1.0/SHA256SUMS.txt)
+- [⬇️ `thuluth-font-v0.1.0.zip`](https://github.com/owlsfiles-ai/thuluth-font/releases/download/v0.1.0/thuluth-font-v0.1.0.zip)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/thuluth-font/releases)
+<!-- downloads:end -->
+
 خطّان عربيان حرّان بروح الثلث، برخصة SIL OFL 1.1، صالحان للعناوين والنصوص المشكولة كاملة، دون نسخ أي خط ملكي.
 
 ![مقارنة النسختين](specimen/comparison.png)
